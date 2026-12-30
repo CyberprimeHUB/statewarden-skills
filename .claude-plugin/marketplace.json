@@ -1,0 +1,19 @@
+{
+  "name": "statewarden-skills",
+  "owner": {
+    "name": "Cyberprime Sp. z o.o.",
+    "email": "support@statewarden.com"
+  },
+  "metadata": {
+    "description": "Official Agent Skills and MCP connector for StateWarden post-quantum BCDR, Air-Gapped MCP co-administration, and Zero-Knowledge endpoint CLI.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "statewarden",
+      "displayName": "StateWarden",
+      "description": "Post-quantum BCDR co-administration via Air-Gapped MCP, Zero-Knowledge endpoint CLI workflows, Vigil CVE triage, and EU NIS2 / KSC / BSIG compliance checks.",
+      "source": "./"
+    }
+  ]
+}

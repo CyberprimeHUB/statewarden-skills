@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "statewarden": {
+      "type": "http",
+      "url": "https://api.statewarden.com/api/mcp",
+      "headers": {
+        "Authorization": "Bearer ${STATEWARDEN_MCP_TOKEN}"
+      }
+    }
+  }
+}

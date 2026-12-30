@@ -1,0 +1,15 @@
+interface:
+  display_name: "StateWarden MCP Co-Admin"
+  short_description: "Operate StateWarden post-quantum BCDR, Vigil CVE triage, and NIS2 compliance via Air-Gapped MCP"
+  default_prompt: "Inspect our accessible StateWarden Realms, verify backup health, and highlight any attention items."
+
+policy:
+  allow_implicit_invocation: true
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "statewarden"
+      description: "StateWarden Stateless Streamable HTTP MCP Server"
+      transport: "streamable_http"
+      url: "https://api.statewarden.com/api/mcp"

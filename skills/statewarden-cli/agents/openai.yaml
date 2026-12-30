@@ -1,0 +1,7 @@
+interface:
+  display_name: "StateWarden Endpoint CLI"
+  short_description: "Install, pair, manage local Zero-Knowledge keys, and run DB/PITR operations with the sw CLI"
+  default_prompt: "Verify local StateWarden agent status, Zero-Knowledge key configuration, and discovered databases on this host."
+
+policy:
+  allow_implicit_invocation: true

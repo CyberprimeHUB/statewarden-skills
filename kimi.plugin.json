@@ -1,0 +1,34 @@
+{
+  "name": "statewarden",
+  "version": "1.0.0",
+  "description": "Official StateWarden post-quantum BCDR, Air-Gapped MCP co-administration, Zero-Knowledge endpoint CLI, Vigil CVE triage, and EU NIS2 / KSC / BSIG compliance skills and MCP connector.",
+  "author": "Cyberprime Sp. z o.o.",
+  "homepage": "https://www.statewarden.com",
+  "license": "Apache-2.0",
+  "keywords": [
+    "statewarden",
+    "bcdr",
+    "backup",
+    "post-quantum",
+    "pqc",
+    "mcp",
+    "zero-knowledge",
+    "proxmox",
+    "vsphere",
+    "cve",
+    "nis2"
+  ],
+  "skills": "./skills/",
+  "mcpServers": {
+    "statewarden": {
+      "url": "https://api.statewarden.com/api/mcp",
+      "bearerTokenEnvVar": "STATEWARDEN_MCP_TOKEN"
+    }
+  },
+  "interface": {
+    "displayName": "StateWarden",
+    "shortDescription": "Post-quantum BCDR, Air-Gapped MCP co-administration, and Zero-Knowledge endpoint CLI",
+    "developerName": "Cyberprime Sp. z o.o.",
+    "websiteURL": "https://www.statewarden.com"
+  }
+}
